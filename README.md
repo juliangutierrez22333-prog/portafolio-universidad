@@ -17,6 +17,8 @@ estructuras de datos, además de una interfaz gráfica en Swing.
 - 🔗 Lista enlazada para los usuarios
 - 🖥️ Interfaz gráfica (Java Swing)
 
+![Interfaz del Sistema de Biblioteca](./sistema-biblioteca-estructuras/docs/captura-interfaz.png)
+
 > **Conceptos:** estructuras de datos propias, recorridos de árbol, encapsulamiento, GUI.
 
 ### 2. [Biblioteca POO](./biblioteca-poo)

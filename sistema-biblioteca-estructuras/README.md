@@ -3,6 +3,13 @@
 Sistema de gestión de biblioteca que implementa **estructuras de datos programadas desde cero**
 (sin usar las de la librería estándar de Java) y una interfaz gráfica en Swing.
 
+## 🖼️ Vista previa
+
+![Interfaz del Sistema de Biblioteca](./docs/captura-interfaz.png)
+
+> La ventana muestra el catálogo recorrido *inorden* desde el ABB (ordenado por ID),
+> la matriz 3×3 de estanterías y el historial de operaciones apiladas (LIFO).
+
 ## ✨ Características
 
 - **Registro de libros** ubicados en una matriz 3×3 que simula estanterías físicas.
