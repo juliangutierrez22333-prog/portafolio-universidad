@@ -3,6 +3,13 @@
 Sistema de biblioteca universitaria por consola centrado en las **buenas prácticas de la
 Programación Orientada a Objetos**: herencia, polimorfismo, interfaces y genéricos.
 
+## 🖥️ Ejemplo de ejecución
+
+![Ejemplo de ejecución de Biblioteca POO](./docs/ejemplo-ejecucion.png)
+
+> Sesión de ejemplo: se listan los libros (físico y digital), se descarga el libro
+> digital y se presta el físico, mostrando el polimorfismo y el uso de `LocalDate`.
+
 ## ✨ Características
 
 - Menú interactivo por consola para gestionar usuarios y libros.

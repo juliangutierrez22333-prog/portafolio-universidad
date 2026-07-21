@@ -29,6 +29,8 @@ Sistema de biblioteca universitaria centrado en **buenas prácticas de diseño o
 - 📦 Programación genérica (`Repositorio<T>`)
 - 📅 Manejo de fechas con `LocalDate`
 
+![Ejemplo de ejecución de Biblioteca POO](./biblioteca-poo/docs/ejemplo-ejecucion.png)
+
 > **Conceptos:** POO, interfaces, genéricos, polimorfismo, menú interactivo por consola.
 
 ### 3. [Ejercicios de Java y POO](./ejercicios-java-poo)
