@@ -44,6 +44,15 @@ Ejercicios más pequeños que muestran conceptos concretos:
 
 ---
 
+## 📄 Proyectos Documentados
+
+Además del código, algunos entregables de curso en formato documento/diseño
+(análisis, diagramas UML, piezas gráficas) están reunidos en
+**[proyectos-documentados](./proyectos-documentados)**, separados de los
+proyectos de software para no mezclar formatos.
+
+---
+
 ## 🛠️ Tecnologías
 
 - **Lenguaje:** Java
